@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Class 12 Smart Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    📘 SmartLearning
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">☰</div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="subject.html">Subjects</a>
+    <a href="Notes.html">Notes</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+</header>
+
+  
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Discover a Smarter Way to Learn</h1>
+    <p>
+      Notes, concepts, practice and learning resources for
+      Class 12 students — all in one place.
+    </p>
+    <a href="subject.html" class="hero-btn">Start Learning</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<a href="subject.html" class="feature-link">
+  <div class="feature-card">
+    <h2>📘 Text Notes</h2>
+    <p>Clean, easy-to-read chapter-wise notes written directly on the website.</p>
+  </div>
+</a>
+
+
+
+
+  <a href="subject.html" class="feature-link">
+  <div class="feature-card">
+    <h2>📝 Board Focus</h2>
+    <p>Content designed according to Punjab Board paper patterns.</p>
+  </div>
+</a>
+
+
+  <a href="subject.html" class="feature-link">
+  <div class="feature-card">
+    <h2>🎯 Smart Practice</h2>
+    <p>Practice concepts clearly and improve exam performance.</p>
+  </div>
+</a>
+
+</section>
+
+<footer>
+  © 2026 Smart Learning |
+  Class 12 Education Platform
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      navLinks.classList.toggle("show");
+    });
+  });
+</script>
+
+</body>
+</html>
